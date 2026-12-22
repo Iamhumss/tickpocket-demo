@@ -1,0 +1,13 @@
+<svg role="img" aria-label="Tickpocket" class="wordmark" viewBox="-8 8 420 224" width="840" height="448" xmlns="http://www.w3.org/2000/svg">
+<defs><g id="tickW" fill-rule="evenodd">
+<path d="M60 14h83v25h-25v62H85V39H60zM151 14h33v87h-33zM269 18l-6 25q-33-14-33 14t34 13l6 26q-12 7-34 7-41 0-41-45t43-46q20 0 31 6ZM277 14h32v33l24-33h36l-36 41 35 46h-38l-21-33v33h-32Z"></path>
+</g><g id="pockW" fill-rule="evenodd">
+<path d="M23 113h36q32 0 32 28 0 30-33 30h-8v23H23Zm27 20v18h6q10 0 10-9t-10-9ZM225 116l-5 23q-29-12-29 15t31 11l4 23q-10 7-29 7-35 0-35-41t38-43q17 0 25 5ZM230 113h27v31l19-31h30l-29 37 28 44h-32l-16-31v31h-27ZM306 113h48v21h-24v9h22v19h-22v11h24v21h-48ZM358 113h58v22h-17v59h-24v-59h-17Z"></path>
+<circle cx="126" cy="154" r="38"></circle></g></defs>
+<g transform="translate(13 20) rotate(-5 197 90) skewX(-9) scale(.95 .94)" stroke-linejoin="round">
+<g stroke="#111a2b" stroke-width="12"><use href="#tickW" y="7"></use><use href="#pockW" y="7"></use><use href="#tickW"></use><use href="#pockW"></use></g>
+<g fill="#c0452e"><use href="#tickW" y="7"></use><use href="#pockW" y="7"></use></g>
+<use href="#tickW" fill="#fff3d0"></use><use href="#pockW" fill="#ffc13a"></use>
+<circle cx="126" cy="154" r="28.5" fill="#152134"></circle><circle cx="126" cy="154" r="23" fill="none" stroke="#ffe0a3" stroke-width="4" stroke-dasharray="2 10.042"></circle><path d="M116 143l10 11 14-9" stroke="#ffd455" stroke-width="5" fill="none" stroke-linecap="round"></path><circle cx="126" cy="154" r="3.6" fill="#fff3d0"></circle>
+<path d="M51 59 28 77l23 16ZM25 59 2 77l23 16Z" fill="#ffc23e"></path><path d="M380 49l7 20 18 4-18 5-7 19-5-19-16-5 16-4Z" fill="#fff3d0"></path>
+</g></svg>
